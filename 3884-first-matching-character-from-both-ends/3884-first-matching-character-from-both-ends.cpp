@@ -2,24 +2,12 @@ class Solution {
 public:
     int firstMatchingIndex(string s) {
           int n = s.size();
-          int left = 0;
-         int right = n-1;
-         if(n==0){
-             return 0;
-         }
-             while(left <=right)
-             {
-                if(s[left] == s[right])
-                {
-                    return left;
-                }
-                else
-                {
-                    left++;
-                    right--;
-                }
+        
+        for(int i=0;i<n;i++){
+            if(s[i] == s[n-i-1]){
+                return i;
             }
-
+        }
         return -1;
     }
     
