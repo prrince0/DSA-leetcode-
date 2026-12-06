@@ -1,24 +1,20 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int left = 0;
+        string ans;
 
-        while (left + 1 < s.size()) {
-            int right = left + 1;
+        for (char ch : s) {
+            if (!ans.empty() &&
+                (abs(ans.back() - ch) == 1 ||
+                 abs(ans.back() - ch) == 25)) {
 
-            int diff = abs(s[left] - s[right]);
-
-            if (diff == 1 || diff == 25) {
-                s.erase(left, 2);
-
-                if (left > 0)
-                    left--;
+                ans.pop_back();
             }
             else {
-                left++;
+                ans.push_back(ch);
             }
         }
 
-        return s;
+        return ans;
     }
 };
