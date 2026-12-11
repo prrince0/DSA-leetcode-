@@ -14,6 +14,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1768-merge-strings-alternately](https://github.com/prrince0/DSA-leetcode-/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/prrince0/DSA-leetcode-/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/prrince0/DSA-leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/prrince0/DSA-leetcode-/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prrince0/DSA-leetcode-/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/prrince0/DSA-leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/prrince0/DSA-leetcode-/tree/main/3913-sort-vowels-by-frequency/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/prrince0/DSA-leetcode-/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
