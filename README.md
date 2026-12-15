@@ -94,6 +94,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prrince0/DSA-leetcode-/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/prrince0/DSA-leetcode-/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1701-average-waiting-time](https://github.com/prrince0/DSA-leetcode-/tree/main/1701-average-waiting-time/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/prrince0/DSA-leetcode-/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prrince0/DSA-leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/prrince0/DSA-leetcode-/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/prrince0/DSA-leetcode-/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
@@ -400,6 +401,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1325-delete-leaves-with-a-given-value](https://github.com/prrince0/DSA-leetcode-/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/prrince0/DSA-leetcode-/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/prrince0/DSA-leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/prrince0/DSA-leetcode-/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/prrince0/DSA-leetcode-/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -416,6 +418,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1254-number-of-closed-islands](https://github.com/prrince0/DSA-leetcode-/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/prrince0/DSA-leetcode-/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/prrince0/DSA-leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/prrince0/DSA-leetcode-/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -482,6 +485,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1091-shortest-path-in-binary-matrix](https://github.com/prrince0/DSA-leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/prrince0/DSA-leetcode-/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/prrince0/DSA-leetcode-/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/prrince0/DSA-leetcode-/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prrince0/DSA-leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Geometry
 | Problem Name | Difficulty |
