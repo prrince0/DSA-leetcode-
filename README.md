@@ -101,6 +101,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prrince0/DSA-leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/prrince0/DSA-leetcode-/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/prrince0/DSA-leetcode-/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/prrince0/DSA-leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/prrince0/DSA-leetcode-/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2248-intersection-of-multiple-arrays](https://github.com/prrince0/DSA-leetcode-/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2256-minimum-average-difference](https://github.com/prrince0/DSA-leetcode-/tree/main/2256-minimum-average-difference/) | Medium |
@@ -536,6 +537,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/prrince0/DSA-leetcode-/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/prrince0/DSA-leetcode-/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/prrince0/DSA-leetcode-/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/prrince0/DSA-leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/prrince0/DSA-leetcode-/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/prrince0/DSA-leetcode-/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prrince0/DSA-leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -620,4 +622,5 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [0084-largest-rectangle-in-histogram](https://github.com/prrince0/DSA-leetcode-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/prrince0/DSA-leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/prrince0/DSA-leetcode-/tree/main/0739-daily-temperatures/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/prrince0/DSA-leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
