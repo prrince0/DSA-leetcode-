@@ -9,7 +9,7 @@ public:
                 currentmin = min(currentmin,nums[j]);
                 currentmax = max(currentmax,nums[j]);
                
-                ans += (currentmax - currentmin);
+                ans += (long long)(currentmax - currentmin);
             }
         }
         return ans;
