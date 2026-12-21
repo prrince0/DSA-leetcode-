@@ -399,6 +399,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [0617-merge-two-binary-trees](https://github.com/prrince0/DSA-leetcode-/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/prrince0/DSA-leetcode-/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/prrince0/DSA-leetcode-/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [0785-is-graph-bipartite](https://github.com/prrince0/DSA-leetcode-/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/prrince0/DSA-leetcode-/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/prrince0/DSA-leetcode-/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/prrince0/DSA-leetcode-/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -418,6 +419,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [0226-invert-binary-tree](https://github.com/prrince0/DSA-leetcode-/tree/main/0226-invert-binary-tree/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/prrince0/DSA-leetcode-/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0617-merge-two-binary-trees](https://github.com/prrince0/DSA-leetcode-/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0785-is-graph-bipartite](https://github.com/prrince0/DSA-leetcode-/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/prrince0/DSA-leetcode-/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/prrince0/DSA-leetcode-/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/prrince0/DSA-leetcode-/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -457,6 +459,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/prrince0/DSA-leetcode-/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/prrince0/DSA-leetcode-/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/prrince0/DSA-leetcode-/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/prrince0/DSA-leetcode-/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/prrince0/DSA-leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -610,6 +613,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/prrince0/DSA-leetcode-/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/prrince0/DSA-leetcode-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Concurrency
 | Problem Name | Difficulty |
@@ -623,4 +627,12 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [0496-next-greater-element-i](https://github.com/prrince0/DSA-leetcode-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/prrince0/DSA-leetcode-/tree/main/0739-daily-temperatures/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/prrince0/DSA-leetcode-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/prrince0/DSA-leetcode-/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/prrince0/DSA-leetcode-/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
