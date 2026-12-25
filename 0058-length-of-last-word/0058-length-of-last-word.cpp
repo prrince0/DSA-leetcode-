@@ -1,21 +1,18 @@
 class Solution {
 public:
     int lengthOfLastWord(string s) {
-        int n = s.length();
-        int count = 0;
+        int n = s.size() - 1;
+        int length = 0;
 
-       
-        int i = n - 1;
-        while(i >= 0 && s[i] == ' ') {
-            i--;
+        for (int i = n; i >= 0; i--) {
+            if (s[i] == ' ' && length == 0) {
+                continue;
+            } else if (s[i] != ' ') {
+                length++;
+            } else {
+                break;
+            }
         }
-
-        
-        while(i >= 0 && s[i] != ' ') {
-            count++;
-            i--;
-        }
-
-        return count;
+        return length;
     }
 };
