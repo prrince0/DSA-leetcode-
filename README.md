@@ -61,6 +61,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prrince0/DSA-leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prrince0/DSA-leetcode-/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/prrince0/DSA-leetcode-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/prrince0/DSA-leetcode-/tree/main/3894-traffic-signal-color/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/prrince0/DSA-leetcode-/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/prrince0/DSA-leetcode-/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Array
@@ -245,6 +246,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [3871-count-commas-in-range-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/prrince0/DSA-leetcode-/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/prrince0/DSA-leetcode-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -297,6 +299,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [3498-reverse-degree-of-a-string](https://github.com/prrince0/DSA-leetcode-/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prrince0/DSA-leetcode-/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/prrince0/DSA-leetcode-/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/prrince0/DSA-leetcode-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
