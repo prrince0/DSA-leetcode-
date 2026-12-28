@@ -143,6 +143,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [3876-construct-uniform-parity-array-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/prrince0/DSA-leetcode-/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prrince0/DSA-leetcode-/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -502,6 +503,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prrince0/DSA-leetcode-/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2256-minimum-average-difference](https://github.com/prrince0/DSA-leetcode-/tree/main/2256-minimum-average-difference/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prrince0/DSA-leetcode-/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
