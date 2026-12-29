@@ -132,6 +132,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [3483-unique-3-digit-even-numbers](https://github.com/prrince0/DSA-leetcode-/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/prrince0/DSA-leetcode-/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/prrince0/DSA-leetcode-/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3693-climbing-stairs-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/prrince0/DSA-leetcode-/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/prrince0/DSA-leetcode-/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prrince0/DSA-leetcode-/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -542,6 +543,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prrince0/DSA-leetcode-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prrince0/DSA-leetcode-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/prrince0/DSA-leetcode-/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [3693-climbing-stairs-ii](https://github.com/prrince0/DSA-leetcode-/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prrince0/DSA-leetcode-/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
