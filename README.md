@@ -221,6 +221,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/prrince0/DSA-leetcode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0263-ugly-number](https://github.com/prrince0/DSA-leetcode-/tree/main/0263-ugly-number/) | Easy |
 | [0415-add-strings](https://github.com/prrince0/DSA-leetcode-/tree/main/0415-add-strings/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prrince0/DSA-leetcode-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -533,6 +534,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/prrince0/DSA-leetcode-/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/prrince0/DSA-leetcode-/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0070-climbing-stairs](https://github.com/prrince0/DSA-leetcode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prrince0/DSA-leetcode-/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prrince0/DSA-leetcode-/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/prrince0/DSA-leetcode-/tree/main/0509-fibonacci-number/) | Easy |
@@ -673,5 +675,6 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/prrince0/DSA-leetcode-/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/prrince0/DSA-leetcode-/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
