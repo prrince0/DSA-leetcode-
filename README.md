@@ -99,6 +99,7 @@ LeetCode DSA solutions in C++ with detailed explanations and complexity analysis
 | [1352-product-of-the-last-k-numbers](https://github.com/prrince0/DSA-leetcode-/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/prrince0/DSA-leetcode-/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prrince0/DSA-leetcode-/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/prrince0/DSA-leetcode-/tree/main/1437-check-if-all-1s-are-at-least-length-k-places-away/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/prrince0/DSA-leetcode-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/prrince0/DSA-leetcode-/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/prrince0/DSA-leetcode-/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
